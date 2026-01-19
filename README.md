@@ -1,2 +1,2 @@
 # shubhamSTE
-This is my first UIT skill based Training Program.
+This is my first UGI skill based Training Program.
